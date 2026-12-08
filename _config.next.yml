@@ -101,8 +101,10 @@ open_graph:
 # Value before `||` delimiter is the target link, value after `||` delimiter is the name of Font Awesome icon.
 # External url should start with http:// or https://
 menu:
-  #home: / || fa fa-home
-  #about: /about/ || fa fa-user
+  home: / || fa fa-home
+  about: /about/ || fa fa-user
+  posts: /posts/ || fa fa-book
+  archives: /archives/ || fa fa-archive
   #tags: /tags/ || fa fa-tags
   #categories: /categories/ || fa fa-layer-group
   #archives: /archives/ || fa fa-archive
